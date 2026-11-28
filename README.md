@@ -512,7 +512,8 @@ MIT License - See LICENSE file
 For issues and questions:
 - Check documentation
 - Review GitHub Issues
-- Contact: contact@yourdomain.com
+- Contact: boynaa1122@gmail.com
+- Line: back_boy
 
 ---
 
